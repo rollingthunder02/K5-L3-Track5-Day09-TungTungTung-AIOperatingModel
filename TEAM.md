@@ -10,8 +10,8 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | | | | Người 1: `ba-tuyen.csv` (chu trình 1), `hoi-dong.md` (chu trình 3), `tiep-nhan.csv` bước 1–4, `lab-9.md` câu 1–2, `so-dang-ky-ai.csv`, mục "Bộ máy quản trị AI" của Charter |
+| 2 | Hung-341 | | | Người 2: `cam-su-dung.md` (chu trình 2), `danh-gia-tac-dong.md` cho BonusFit (bước 5), `lab-9.md` câu 3 và nguồn, `chinh-sach-ai.md`, đánh giá tác động capstone cho SafeScore |
 
 ## Vai trong ba chu trình và Lab 9
 
@@ -27,6 +27,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @Hung-341
+
+- Việc đã làm: viết ba sử dụng bị cấm, đánh giá tác động cho BonusFit và SafeScore, và bản phác thảo chính sách AI chín mục.
+- Điều học được: DPIA chỉ trả lời dữ liệu có được xử lý đúng không; đánh giá tác động AI phải hỏi thêm mô hình sai với ai và sai thì người đó mất gì, như tài xế phanh tránh người mà vẫn bị trừ điểm.
 
 ### @ten-github
 
